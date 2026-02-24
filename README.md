@@ -1,7 +1,9 @@
 # La Matriz (SoulCoin)
-This repository contains a startup concept developed for a Technology Entrepreneurship course. 
+This repository contains a startup concept developed with Danielle Gauthier for the Technology Entrepreneurship course at Northwestern University.
 The project focused on designing a privacy-first mental health journaling platform using blockchain infrastructure and a tokenized data model.
 While theoretical, the project emphasized rigorous market validation, financial modeling, and enterprise go-to-market strategy.
+
+[Our Presentation](https://github.com/LidaTetyu/Technology-Entrepreneurship-Class-Project/blob/main/La%20Matriz%20Pitch.pdf)
 
 ### What I Worked On
 
